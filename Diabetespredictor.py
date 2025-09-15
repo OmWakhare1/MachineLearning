@@ -239,22 +239,6 @@ def main():
         print(line)
         print("---------------------------------------Thank you for using our Application--------------------------------------")
 
-   
-
-
-
-
-
-
-    
-
-
-
-
-
-
-
-
 
 if __name__ == "__main__":
     main()
